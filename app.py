@@ -143,7 +143,7 @@ def customer_map(points, you=None):
         x=alt.X("PC1:Q", title="Customer maturity and loyalty  →"),
         y=alt.Y("PC2:Q", title="Spending power  →"),
         color=alt.Color("Segment:N", scale=alt.Scale(domain=NAMES, range=COLOURS),
-                        legend=alt.Legend(orient="bottom", title=None, columns=2)),
+                        legend=alt.Legend(orient="bottom", title=None, columns=2, labelLimit=320)),
         tooltip=["Segment", alt.Tooltip("Age:Q", format=".0f"),
                  alt.Tooltip("MonthlyIncome_RWF:Q", format=",.0f", title="Income"),
                  alt.Tooltip("VisitsPerMonth:Q", title="Visits"),
